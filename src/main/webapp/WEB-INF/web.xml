@@ -66,12 +66,12 @@
      <url-pattern>/login</url-pattern>
      </servlet-mapping> -->
      
-      <servlet>
+    <!--   <servlet>
      <servlet-name>Loginservletexample</servlet-name>
-     <servlet-class>com.helloworld.Loginservletexample</servlet-class>
+     <servlet-class>com.helloworld.Loginservletexample</servlet-class> -->
     
      
-     <!-- ServiceConfig params (to this servlet only) -->
+     <!-- ServiceConfig params (to this servlet only) 
      <init-param>
      <param-name>dbUser</param-name>
      <param-value>Saravanan</param-value>
@@ -83,18 +83,18 @@
      </init-param>
      
       </servlet>
+     -->
      
-     
-     <!-- URL mapping -->
+     <!-- URL mapping 
      
      <servlet-mapping>
      <servlet-name>Loginservletexample</servlet-name>
      <url-pattern>/login</url-pattern>
      </servlet-mapping>
+     -->
      
      
-     
-     <!-- AppinfoServlet -->
+     <!-- AppinfoServlet 
      
       <servlet>
      <servlet-name>Appinfoservlet</servlet-name>
@@ -105,9 +105,9 @@
      <servlet-name>Appinfoservlet</servlet-name>
      <url-pattern>/info</url-pattern>
      </servlet-mapping>
+     -->
      
-     
-     
+   <!--    
    <context-param>
    <param-name>websitename</param-name>
    <param-value>D-tools CA USA</param-value>
@@ -117,5 +117,45 @@
    <param-name>developeremail</param-name>
    <param-value>saravananm@d-tools.com</param-value>
    </context-param>  
-     
+   
+   -->
+   
+   <!--  
+   <servlet>
+   <servlet-name>FormServlet</servlet-name>
+   <servlet-class>com.helloworld.FormServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+   <servlet-name>FormServlet</servlet-name>
+   <url-pattern>/submit</url-pattern>
+   </servlet-mapping>
+   
+   -->
+   <!--  
+      <servlet>
+   <servlet-name>IncludeServlet</servlet-name>
+   <servlet-class>com.helloworld.IncludeServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+   <servlet-name>IncludeServlet</servlet-name>
+   <url-pattern>/include</url-pattern>
+   </servlet-mapping>
+   
+      -->
+      
+    <servlet>
+   <servlet-name>ControllerServlet</servlet-name>
+   <servlet-class>requestdispatcher.ControllerServlet</servlet-class>
+   </servlet>
+   
+   <servlet-mapping>
+   <servlet-name>ControllerServlet</servlet-name>
+   <url-pattern>/home</url-pattern>
+   </servlet-mapping>
+   
+      
+      
+      
 </web-app>
